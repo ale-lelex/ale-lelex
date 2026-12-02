@@ -1,5 +1,4 @@
-# alelelex.
-- haxball
-- headless host
-- stuff ig
-- !bb
+# aleks.squared
+- carball
+- comp sci
+- hs class of '30
